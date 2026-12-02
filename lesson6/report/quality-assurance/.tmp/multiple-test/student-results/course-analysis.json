@@ -1,0 +1,347 @@
+{
+  "simulation_all_null": {
+    "raw": {
+      "mean_R": 49.944,
+      "mean_V": 49.944,
+      "FWER_estimate": 1.0,
+      "FDR_estimate": 1.0,
+      "sd_R": 6.761847867749362,
+      "p05_R": 39.0,
+      "p95_R": 61.0,
+      "first_R": 42
+    },
+    "bonferroni": {
+      "mean_R": 0.051,
+      "mean_V": 0.051,
+      "FWER_estimate": 0.051,
+      "FDR_estimate": 0.051,
+      "sd_R": 0.22010780869257554,
+      "p05_R": 0.0,
+      "p95_R": 1.0,
+      "first_R": 0
+    },
+    "bh": {
+      "mean_R": 0.052,
+      "mean_V": 0.052,
+      "FWER_estimate": 0.051,
+      "FDR_estimate": 0.051,
+      "sd_R": 0.22659953077477313,
+      "p05_R": 0.0,
+      "p95_R": 1.0,
+      "first_R": 0
+    }
+  },
+  "simulation_signal_1_0": {
+    "raw": {
+      "mean_R": 122.523,
+      "mean_V": 44.799,
+      "FWER_estimate": 1.0,
+      "FDR_estimate": 0.36434206008805925,
+      "mean_power": 0.77724
+    },
+    "bonferroni": {
+      "mean_R": 6.001,
+      "mean_V": 0.044,
+      "FWER_estimate": 0.044,
+      "FDR_estimate": 0.007487301587301588,
+      "mean_power": 0.059570000000000005
+    },
+    "bh": {
+      "mean_R": 30.094,
+      "mean_V": 1.445,
+      "FWER_estimate": 0.754,
+      "FDR_estimate": 0.0460769272630204,
+      "mean_power": 0.28649
+    }
+  },
+  "simulation_signal_0_5": {
+    "raw": {
+      "mean_R": 72.361,
+      "mean_V": 44.799,
+      "FWER_estimate": 1.0,
+      "FDR_estimate": 0.6187276475216965,
+      "mean_power": 0.27562000000000003
+    },
+    "bonferroni": {
+      "mean_R": 0.27,
+      "mean_V": 0.044,
+      "FWER_estimate": 0.044,
+      "FDR_estimate": 0.03933333333333333,
+      "mean_power": 0.00226
+    },
+    "bh": {
+      "mean_R": 0.407,
+      "mean_V": 0.072,
+      "FWER_estimate": 0.07,
+      "FDR_estimate": 0.04526666666666666,
+      "mean_power": 0.0033499999999999997
+    }
+  },
+  "discovery": {
+    "family_size": 7129,
+    "bonferroni_raw_threshold": 7.013606396409034e-06,
+    "counts": {
+      "raw": 1694,
+      "bonferroni": 26,
+      "bh": 535
+    },
+    "candidates": [
+      {
+        "probe": "U22376_cds2_s_at",
+        "n_AML": 11,
+        "n_ALL": 27,
+        "delta_AML_minus_ALL": -3160.9326599326596,
+        "ci95_low": -3977.84857290844,
+        "ci95_high": -2344.016746956879,
+        "cohen_d": -1.8484242327912777,
+        "raw": 8.38871462033076e-09,
+        "bonferroni": 5.980314652833798e-05,
+        "bh": 5.980314652833798e-05
+      },
+      {
+        "probe": "X59417_at",
+        "n_AML": 11,
+        "n_ALL": 27,
+        "delta_AML_minus_ALL": -3223.1885521885524,
+        "ci95_low": -4187.524085753,
+        "ci95_high": -2258.853018624105,
+        "cohen_d": -1.6356076618306048,
+        "raw": 9.821652376358923e-08,
+        "bonferroni": 0.0007001855979106277,
+        "bh": 0.00035009279895531384
+      },
+      {
+        "probe": "M55150_at",
+        "n_AML": 11,
+        "n_ALL": 27,
+        "delta_AML_minus_ALL": 1025.976430976431,
+        "ci95_low": 759.1329678195967,
+        "ci95_high": 1292.8198941332653,
+        "cohen_d": 2.9769825991030405,
+        "raw": 2.472592990357617e-07,
+        "bonferroni": 0.001762711542825945,
+        "bh": 0.00046357737947431906
+      },
+      {
+        "probe": "M31211_s_at",
+        "n_AML": 11,
+        "n_ALL": 27,
+        "delta_AML_minus_ALL": -398.8451178451179,
+        "ci95_low": -527.4057764643476,
+        "ci95_high": -270.2844592258882,
+        "cohen_d": -1.5936435368399522,
+        "raw": 2.9172954009679676e-07,
+        "bonferroni": 0.0020797398913500642,
+        "bh": 0.00046357737947431906
+      },
+      {
+        "probe": "L13278_at",
+        "n_AML": 11,
+        "n_ALL": 27,
+        "delta_AML_minus_ALL": -127.38047138047138,
+        "ci95_low": -168.54436611341788,
+        "ci95_high": -86.21657664752486,
+        "cohen_d": -1.5652184075827307,
+        "raw": 3.251349273911622e-07,
+        "bonferroni": 0.0023178868973715953,
+        "bh": 0.00046357737947431906
+      },
+      {
+        "probe": "D26156_s_at",
+        "n_AML": 11,
+        "n_ALL": 27,
+        "delta_AML_minus_ALL": -727.1818181818181,
+        "ci95_low": -969.0774978442385,
+        "ci95_high": -485.28613851939775,
+        "cohen_d": -1.5926498794478643,
+        "raw": 5.184004402863206e-07,
+        "bonferroni": 0.0036956767388011797,
+        "bh": 0.00061594612313353
+      },
+      {
+        "probe": "M92287_at",
+        "n_AML": 11,
+        "n_ALL": 27,
+        "delta_AML_minus_ALL": -2955.845117845118,
+        "ci95_low": -3925.7519994619875,
+        "ci95_high": -1985.9382362282481,
+        "cohen_d": -1.4668041352308256,
+        "raw": 6.826528433075045e-07,
+        "bonferroni": 0.004866632119939199,
+        "bh": 0.0006605927143408512
+      },
+      {
+        "probe": "U09087_s_at",
+        "n_AML": 11,
+        "n_ALL": 27,
+        "delta_AML_minus_ALL": -133.97979797979798,
+        "ci95_low": -178.5563952252204,
+        "ci95_high": -89.40320073437556,
+        "cohen_d": -1.4656744654663143,
+        "raw": 7.413019658755519e-07,
+        "bonferroni": 0.00528474171472681,
+        "bh": 0.0006605927143408512
+      },
+      {
+        "probe": "U05259_rna1_at",
+        "n_AML": 11,
+        "n_ALL": 27,
+        "delta_AML_minus_ALL": -3274.744107744108,
+        "ci95_low": -4361.725417528543,
+        "ci95_high": -2187.7627979596728,
+        "cohen_d": -1.4112065258316422,
+        "raw": 1.3149363333970197e-06,
+        "bonferroni": 0.009374181120787353,
+        "bh": 0.0010260752158482995
+      },
+      {
+        "probe": "X74262_at",
+        "n_AML": 11,
+        "n_ALL": 27,
+        "delta_AML_minus_ALL": -1161.2356902356903,
+        "ci95_low": -1555.8835120641245,
+        "ci95_high": -766.5878684072561,
+        "cohen_d": -1.3989170645493745,
+        "raw": 1.488034091899196e-06,
+        "bonferroni": 0.01060819504114937,
+        "bh": 0.0010260752158482995
+      }
+    ]
+  },
+  "replication": {
+    "candidate_count": 10,
+    "replicated_count": 7,
+    "rows": [
+      {
+        "probe": "U22376_cds2_s_at",
+        "n_AML": 14,
+        "n_ALL": 20,
+        "discovery_delta": -3160.9326599326596,
+        "delta_AML_minus_ALL": -1766.7285714285715,
+        "ci95_low": -2850.7214576177794,
+        "ci95_high": -682.7356852393639,
+        "raw": 0.002318603777394287,
+        "bonferroni": 0.02318603777394287,
+        "same_direction": true,
+        "replicated": true
+      },
+      {
+        "probe": "X59417_at",
+        "n_AML": 14,
+        "n_ALL": 20,
+        "discovery_delta": -3223.1885521885524,
+        "delta_AML_minus_ALL": -2887.307142857143,
+        "ci95_low": -3974.614086479137,
+        "ci95_high": -1800.000199235149,
+        "raw": 1.5472816407084454e-05,
+        "bonferroni": 0.00015472816407084453,
+        "same_direction": true,
+        "replicated": true
+      },
+      {
+        "probe": "M55150_at",
+        "n_AML": 14,
+        "n_ALL": 20,
+        "discovery_delta": 1025.976430976431,
+        "delta_AML_minus_ALL": 758.1285714285714,
+        "ci95_low": 357.2953802080208,
+        "ci95_high": 1158.961762649122,
+        "raw": 0.0009016937618617182,
+        "bonferroni": 0.009016937618617183,
+        "same_direction": true,
+        "replicated": true
+      },
+      {
+        "probe": "M31211_s_at",
+        "n_AML": 14,
+        "n_ALL": 20,
+        "discovery_delta": -398.8451178451179,
+        "delta_AML_minus_ALL": -292.3285714285714,
+        "ci95_low": -406.1646525119794,
+        "ci95_high": -178.49249034516345,
+        "raw": 1.0238027685294039e-05,
+        "bonferroni": 0.00010238027685294039,
+        "same_direction": true,
+        "replicated": true
+      },
+      {
+        "probe": "L13278_at",
+        "n_AML": 14,
+        "n_ALL": 20,
+        "discovery_delta": -127.38047138047138,
+        "delta_AML_minus_ALL": -77.16428571428571,
+        "ci95_low": -135.1460444575241,
+        "ci95_high": -19.182526971047302,
+        "raw": 0.010747883100578469,
+        "bonferroni": 0.10747883100578469,
+        "same_direction": true,
+        "replicated": false
+      },
+      {
+        "probe": "D26156_s_at",
+        "n_AML": 14,
+        "n_ALL": 20,
+        "discovery_delta": -727.1818181818181,
+        "delta_AML_minus_ALL": -671.2,
+        "ci95_low": -1071.759013094385,
+        "ci95_high": -270.6409869056152,
+        "raw": 0.0019745778413528653,
+        "bonferroni": 0.019745778413528654,
+        "same_direction": true,
+        "replicated": true
+      },
+      {
+        "probe": "M92287_at",
+        "n_AML": 14,
+        "n_ALL": 20,
+        "discovery_delta": -2955.845117845118,
+        "delta_AML_minus_ALL": -3661.464285714286,
+        "ci95_low": -4916.43981745173,
+        "ci95_high": -2406.4887539768415,
+        "raw": 5.4124547197011705e-06,
+        "bonferroni": 5.412454719701171e-05,
+        "same_direction": true,
+        "replicated": true
+      },
+      {
+        "probe": "U09087_s_at",
+        "n_AML": 14,
+        "n_ALL": 20,
+        "discovery_delta": -133.97979797979798,
+        "delta_AML_minus_ALL": -49.81428571428571,
+        "ci95_low": -96.95820844421966,
+        "ci95_high": -2.6703629843517547,
+        "raw": 0.03901907749730877,
+        "bonferroni": 0.3901907749730877,
+        "same_direction": true,
+        "replicated": false
+      },
+      {
+        "probe": "U05259_rna1_at",
+        "n_AML": 14,
+        "n_ALL": 20,
+        "discovery_delta": -3274.744107744108,
+        "delta_AML_minus_ALL": -4460.907142857143,
+        "ci95_low": -5985.160214892899,
+        "ci95_high": -2936.654070821388,
+        "raw": 5.65932836148909e-06,
+        "bonferroni": 5.65932836148909e-05,
+        "same_direction": true,
+        "replicated": true
+      },
+      {
+        "probe": "X74262_at",
+        "n_AML": 14,
+        "n_ALL": 20,
+        "discovery_delta": -1161.2356902356903,
+        "delta_AML_minus_ALL": -352.2428571428572,
+        "ci95_low": -659.6114107369986,
+        "ci95_high": -44.87430354871583,
+        "raw": 0.026037737144356417,
+        "bonferroni": 0.26037737144356415,
+        "same_direction": true,
+        "replicated": false
+      }
+    ]
+  }
+}

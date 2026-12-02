@@ -1,0 +1,34 @@
+# Python environments and generated caches
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.pytest_cache/
+
+# JavaScript dependencies
+node_modules/
+
+# Local secrets and credentials
+.env
+.env.*
+!.env.example
+!.env.sample
+.aws/
+*.pem
+*.key
+
+# Local agent and operating system files
+.codex/
+.agents/
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Temporary Office documents
+~$*
+
+# Local document-rendering workspaces and diagnostic logs
+runtime-work/
+.qa_before/
+*.log

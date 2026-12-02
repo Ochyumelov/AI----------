@@ -1,0 +1,168 @@
+{
+  "input": "C:\\Users\\wrz\\Desktop\\AI\u4eba\u5de5\u667a\u80fd\u5e94\u7528\\4. Dimension-reduction\\student-package\\pbl-high-dimension-reduction-student-worksheet.docx",
+  "fonts_by_char_count": {},
+  "direct_run_formatting_runs": 709,
+  "direct_paragraph_formatting_paragraphs": 709,
+  "heading_like_paragraphs_not_heading_style": [
+    {
+      "para_index": 154,
+      "text": "\u95ee\u9898",
+      "style": "Normal"
+    },
+    {
+      "para_index": 155,
+      "text": "\u8bc1\u636e\u4e0e\u9636\u6bb5",
+      "style": "Normal"
+    },
+    {
+      "para_index": 156,
+      "text": "\u81ea\u5b66\u5206\u949f",
+      "style": "Normal"
+    },
+    {
+      "para_index": 175,
+      "text": "\u65f6\u95f4",
+      "style": "Normal"
+    },
+    {
+      "para_index": 176,
+      "text": "\u4e2a\u4eba\u52a8\u4f5c",
+      "style": "Normal"
+    },
+    {
+      "para_index": 177,
+      "text": "\u8bb0\u5f55\u4f4d\u7f6e",
+      "style": "Normal"
+    },
+    {
+      "para_index": 202,
+      "text": "\u7f16\u53f7\n\u5bf9\u5e94",
+      "style": "Normal"
+    },
+    {
+      "para_index": 203,
+      "text": "\u8d44\u6599\u4e0e\u5177\u4f53\u8303\u56f4",
+      "style": "Normal"
+    },
+    {
+      "para_index": 204,
+      "text": "\u7ea6\u9700",
+      "style": "Normal"
+    },
+    {
+      "para_index": 205,
+      "text": "\u8bfb\u5b8c\u5e94\u8be5\u80fd\u56de\u7b54",
+      "style": "Normal"
+    },
+    {
+      "para_index": 218,
+      "text": "\u7f16\u53f7\n\u5bf9\u5e94",
+      "style": "Normal"
+    },
+    {
+      "para_index": 219,
+      "text": "\u8d44\u6599\u4e0e\u5177\u4f53\u8303\u56f4",
+      "style": "Normal"
+    },
+    {
+      "para_index": 220,
+      "text": "\u7ea6\u9700",
+      "style": "Normal"
+    },
+    {
+      "para_index": 221,
+      "text": "\u8bfb\u5b8c\u5e94\u8be5\u80fd\u56de\u7b54",
+      "style": "Normal"
+    },
+    {
+      "para_index": 254,
+      "text": "\u66f4\u65b0\u5bf9\u8c61",
+      "style": "Normal"
+    },
+    {
+      "para_index": 255,
+      "text": "\u5f53\u524d\u5224\u65ad\u53ca\u65b9\u6848",
+      "style": "Normal"
+    },
+    {
+      "para_index": 256,
+      "text": "\u652f\u6301\u6216\u53cd\u8bc1\u7f16\u53f7",
+      "style": "Normal"
+    },
+    {
+      "para_index": 257,
+      "text": "\u4ec0\u4e48\u53d1\u73b0\u4f1a\u6539\u53d8\u5224\u65ad",
+      "style": "Normal"
+    },
+    {
+      "para_index": 286,
+      "text": "\u4e2a\u4eba\u8bb0\u5f55",
+      "style": "Normal"
+    },
+    {
+      "para_index": 288,
+      "text": "\u95ee\u9898\u7c07",
+      "style": "Normal"
+    }
+  ],
+  "examples": {
+    "direct_paragraph_formatting": [
+      {
+        "para_index": 154,
+        "text": "\u95ee\u9898",
+        "style": "Normal"
+      },
+      {
+        "para_index": 155,
+        "text": "\u8bc1\u636e\u4e0e\u9636\u6bb5",
+        "style": "Normal"
+      },
+      {
+        "para_index": 156,
+        "text": "\u81ea\u5b66\u5206\u949f",
+        "style": "Normal"
+      },
+      {
+        "para_index": 157,
+        "text": "Q1 120\u4eba\u4e0e\u4e0a\u4e07\u4e2a\u57fa\u56e0\u5206\u522b\u610f\u5473\u7740\u4ec0\u4e48\uff1f",
+        "style": "Normal"
+      },
+      {
+        "para_index": 158,
+        "text": "\u8868 A1\u3001\u8868 A2\u3001\u8868 A3 / A",
+        "style": "Normal"
+      }
+    ],
+    "direct_run_formatting": [
+      {
+        "para_index": 154,
+        "run_text": "\u95ee\u9898",
+        "style": "Normal"
+      },
+      {
+        "para_index": 155,
+        "run_text": "\u8bc1\u636e\u4e0e\u9636\u6bb5",
+        "style": "Normal"
+      },
+      {
+        "para_index": 156,
+        "run_text": "\u81ea\u5b66\u5206\u949f",
+        "style": "Normal"
+      },
+      {
+        "para_index": 157,
+        "run_text": "Q1 120\u4eba\u4e0e\u4e0a\u4e07\u4e2a\u57fa\u56e0\u5206\u522b\u610f\u5473\u7740\u4ec0\u4e48\uff1f",
+        "style": "Normal"
+      },
+      {
+        "para_index": 158,
+        "run_text": "\u8868 A1\u3001\u8868 A2\u3001\u8868 A3 / A",
+        "style": "Normal"
+      }
+    ]
+  },
+  "notes": [
+    "Direct formatting is not always wrong, but it often causes inconsistent output when templates change.",
+    "Heading-like paragraphs not using Heading styles can break TOC and accessibility."
+  ]
+}
